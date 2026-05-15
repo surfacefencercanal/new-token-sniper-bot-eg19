@@ -1,4 +1,4 @@
-# 
+# premium new token sniper bot | proxy-transactions + rug-pull-detection offers the most advanced new token sniper bot, with proxy-transactions and rug-pull-detection. Ideal for
 
 
 
